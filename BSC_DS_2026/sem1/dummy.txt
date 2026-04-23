@@ -1,0 +1,3 @@
+Maths for Data Science 
+Statistics for Data Science
+Data Science Fundamentals
